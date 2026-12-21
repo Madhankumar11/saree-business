@@ -1,0 +1,1844 @@
+{
+ "categories": [
+  {
+   "slug": "peacock-medallion",
+   "name": "Peacock Medallion",
+   "description": "Butta weave body with a wide zari border of paisley-peacock medallions."
+  },
+  {
+   "slug": "diamond-floral",
+   "name": "Diamond Floral",
+   "description": "Diamond lattice body with a floral zari border."
+  },
+  {
+   "slug": "chakra-checks",
+   "name": "Chakra Checks",
+   "description": "Square block motifs on the body with a peacock and floral zari border."
+  },
+  {
+   "slug": "heritage-weave",
+   "name": "Zari Oval",
+   "description": "Self-woven oval body with a broad gold zari border."
+  },
+  {
+   "slug": "procession-border",
+   "name": "Heritage Procession",
+   "description": "Self-woven body with a figurative procession scene woven into the border."
+  },
+  {
+   "slug": "diamond-panel",
+   "name": "Diamond Panel",
+   "description": "Subtle self-woven body with a diamond-panel zari border."
+  },
+  {
+   "slug": "temple-arch",
+   "name": "Temple Arch",
+   "description": "Checked body with a temple-arch zari border."
+  },
+  {
+   "slug": "checkered-weave",
+   "name": "Checkered Weave",
+   "description": "Checkerboard weave body with a fine zari lattice border."
+  },
+  {
+   "slug": "paisley-zari",
+   "name": "Paisley Zari",
+   "description": "Self-woven body with a large paisley zari border."
+  },
+  {
+   "slug": "leaf-border",
+   "name": "Leaf Border",
+   "description": "Plain-toned body with an oversized leaf motif zari border."
+  },
+  {
+   "slug": "floral-medallion",
+   "name": "Floral Medallion",
+   "description": "Self-woven body with round floral medallions along the border."
+  },
+  {
+   "slug": "rose-border",
+   "name": "Rose Border",
+   "description": "Self-woven body with a blooming flower zari border."
+  },
+  {
+   "slug": "butta-classics",
+   "name": "Butta Classics",
+   "description": "Butta weave body with a contrasting motif border."
+  },
+  {
+   "slug": "floral-jaal",
+   "name": "Floral Jaal",
+   "description": "All-over floral vine weave with a rich zari border and contrast pleats."
+  },
+  {
+   "slug": "contrast-pallu",
+   "name": "Contrast Pallu",
+   "description": "Contrast border and pallu with a matching blouse piece shown in the photo."
+  },
+  {
+   "slug": "rose-self",
+   "name": "Rose Self Weave",
+   "description": "Tone-on-tone floral body with a contrast zari border."
+  },
+  {
+   "slug": "parrot-border",
+   "name": "Parrot Border",
+   "description": "Mini butta body with a parrot motif zari border and contrast pleats."
+  },
+  {
+   "slug": "floral-sprig",
+   "name": "Floral Sprig",
+   "description": "Striped weave with a large floral sprig motif in zari."
+  },
+  {
+   "slug": "peacock-pallu",
+   "name": "Peacock Pallu",
+   "description": "Large peacock motif with an ornate zari panel."
+  }
+ ],
+ "products": [
+  {
+   "code": "NZ-001",
+   "name": "Olive Green Peacock Medallion Saree",
+   "category": "peacock-medallion",
+   "design": "Peacock Medallion",
+   "work": "Butta weave body with a wide zari border of paisley-peacock medallions.",
+   "colorName": "Olive Green",
+   "colors": [
+    "Green"
+   ],
+   "images": [
+    "assets/originals/peacock-medallion/001.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-002",
+   "name": "Antique Olive Peacock Medallion Saree",
+   "category": "peacock-medallion",
+   "design": "Peacock Medallion",
+   "work": "Butta weave body with a wide zari border of paisley-peacock medallions.",
+   "colorName": "Antique Olive",
+   "colors": [
+    "Green",
+    "Gold"
+   ],
+   "images": [
+    "assets/originals/peacock-medallion/002.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-003",
+   "name": "Sea Green Peacock Medallion Saree",
+   "category": "peacock-medallion",
+   "design": "Peacock Medallion",
+   "work": "Butta weave body with a wide zari border of paisley-peacock medallions.",
+   "colorName": "Sea Green",
+   "colors": [
+    "Green"
+   ],
+   "images": [
+    "assets/originals/peacock-medallion/004.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-004",
+   "name": "Peacock Green Peacock Medallion Saree",
+   "category": "peacock-medallion",
+   "design": "Peacock Medallion",
+   "work": "Butta weave body with a wide zari border of paisley-peacock medallions.",
+   "colorName": "Peacock Green",
+   "colors": [
+    "Green"
+   ],
+   "images": [
+    "assets/originals/peacock-medallion/007.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-005",
+   "name": "Olive Navy Peacock Medallion Saree",
+   "category": "peacock-medallion",
+   "design": "Peacock Medallion",
+   "work": "Butta weave body with a wide zari border of paisley-peacock medallions.",
+   "colorName": "Olive Navy",
+   "colors": [
+    "Green",
+    "Blue"
+   ],
+   "images": [
+    "assets/originals/peacock-medallion/008.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-006",
+   "name": "Bottle Green Peacock Medallion Saree",
+   "category": "peacock-medallion",
+   "design": "Peacock Medallion",
+   "work": "Butta weave body with a wide zari border of paisley-peacock medallions.",
+   "colorName": "Bottle Green",
+   "colors": [
+    "Green"
+   ],
+   "images": [
+    "assets/originals/peacock-medallion/039.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-007",
+   "name": "Burnt Orange Peacock Medallion Saree",
+   "category": "peacock-medallion",
+   "design": "Peacock Medallion",
+   "work": "Butta weave body with a wide zari border of paisley-peacock medallions.",
+   "colorName": "Burnt Orange",
+   "colors": [
+    "Orange"
+   ],
+   "images": [
+    "assets/originals/peacock-medallion/095.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-008",
+   "name": "Rose Pink Peacock Medallion Saree",
+   "category": "peacock-medallion",
+   "design": "Peacock Medallion",
+   "work": "Butta weave body with a wide zari border of paisley-peacock medallions.",
+   "colorName": "Rose Pink",
+   "colors": [
+    "Pink"
+   ],
+   "images": [
+    "assets/originals/peacock-medallion/096.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-009",
+   "name": "Coral Pink Peacock Medallion Saree",
+   "category": "peacock-medallion",
+   "design": "Peacock Medallion",
+   "work": "Butta weave body with a wide zari border of paisley-peacock medallions.",
+   "colorName": "Coral Pink",
+   "colors": [
+    "Pink",
+    "Orange"
+   ],
+   "images": [
+    "assets/originals/peacock-medallion/102.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-010",
+   "name": "Rani Pink Diamond Floral Saree",
+   "category": "diamond-floral",
+   "design": "Diamond Floral",
+   "work": "Diamond lattice body with a floral zari border.",
+   "colorName": "Rani Pink",
+   "colors": [
+    "Pink",
+    "Purple"
+   ],
+   "images": [
+    "assets/originals/diamond-floral/003.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-011",
+   "name": "Tangerine Diamond Floral Saree",
+   "category": "diamond-floral",
+   "design": "Diamond Floral",
+   "work": "Diamond lattice body with a floral zari border.",
+   "colorName": "Tangerine",
+   "colors": [
+    "Orange",
+    "Purple"
+   ],
+   "images": [
+    "assets/originals/diamond-floral/006.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-012",
+   "name": "Mustard Diamond Floral Saree",
+   "category": "diamond-floral",
+   "design": "Diamond Floral",
+   "work": "Diamond lattice body with a floral zari border.",
+   "colorName": "Mustard",
+   "colors": [
+    "Yellow"
+   ],
+   "images": [
+    "assets/originals/diamond-floral/009.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-013",
+   "name": "Bronze Violet Diamond Floral Saree",
+   "category": "diamond-floral",
+   "design": "Diamond Floral",
+   "work": "Diamond lattice body with a floral zari border.",
+   "colorName": "Bronze Violet",
+   "colors": [
+    "Brown",
+    "Blue"
+   ],
+   "images": [
+    "assets/originals/diamond-floral/027.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-014",
+   "name": "Magenta Diamond Floral Saree",
+   "category": "diamond-floral",
+   "design": "Diamond Floral",
+   "work": "Diamond lattice body with a floral zari border.",
+   "colorName": "Magenta",
+   "colors": [
+    "Pink",
+    "Purple"
+   ],
+   "images": [
+    "assets/originals/diamond-floral/056.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-015",
+   "name": "Sunset Orange Diamond Floral Saree",
+   "category": "diamond-floral",
+   "design": "Diamond Floral",
+   "work": "Diamond lattice body with a floral zari border.",
+   "colorName": "Sunset Orange",
+   "colors": [
+    "Orange",
+    "Purple"
+   ],
+   "images": [
+    "assets/originals/diamond-floral/058.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-016",
+   "name": "Sky Blue Diamond Floral Saree",
+   "category": "diamond-floral",
+   "design": "Diamond Floral",
+   "work": "Diamond lattice body with a floral zari border.",
+   "colorName": "Sky Blue",
+   "colors": [
+    "Blue"
+   ],
+   "images": [
+    "assets/originals/diamond-floral/097.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-017",
+   "name": "Teal Green Diamond Floral Saree",
+   "category": "diamond-floral",
+   "design": "Diamond Floral",
+   "work": "Diamond lattice body with a floral zari border.",
+   "colorName": "Teal Green",
+   "colors": [
+    "Green",
+    "Blue"
+   ],
+   "images": [
+    "assets/originals/diamond-floral/099.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-018",
+   "name": "Marigold Orange Chakra Checks Saree",
+   "category": "chakra-checks",
+   "design": "Chakra Checks",
+   "work": "Square block motifs on the body with a peacock and floral zari border.",
+   "colorName": "Marigold Orange",
+   "colors": [
+    "Orange",
+    "Purple"
+   ],
+   "images": [
+    "assets/originals/chakra-checks/005.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-019",
+   "name": "Flame Orange Chakra Checks Saree",
+   "category": "chakra-checks",
+   "design": "Chakra Checks",
+   "work": "Square block motifs on the body with a peacock and floral zari border.",
+   "colorName": "Flame Orange",
+   "colors": [
+    "Orange",
+    "Purple"
+   ],
+   "images": [
+    "assets/originals/chakra-checks/016.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-020",
+   "name": "Gold Violet Chakra Checks Saree",
+   "category": "chakra-checks",
+   "design": "Chakra Checks",
+   "work": "Square block motifs on the body with a peacock and floral zari border.",
+   "colorName": "Gold Violet",
+   "colors": [
+    "Gold",
+    "Purple"
+   ],
+   "images": [
+    "assets/originals/chakra-checks/032.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-021",
+   "name": "Olive Navy Chakra Checks Saree",
+   "category": "chakra-checks",
+   "design": "Chakra Checks",
+   "work": "Square block motifs on the body with a peacock and floral zari border.",
+   "colorName": "Olive Navy",
+   "colors": [
+    "Green",
+    "Blue"
+   ],
+   "images": [
+    "assets/originals/chakra-checks/044.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-022",
+   "name": "Royal Purple Oval Weave Saree",
+   "category": "heritage-weave",
+   "design": "Zari Oval",
+   "work": "Self-woven oval body with a broad gold zari border.",
+   "colorName": "Royal Purple",
+   "colors": [
+    "Purple",
+    "Gold"
+   ],
+   "images": [
+    "assets/originals/heritage-weave/011.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-023",
+   "name": "Crimson Oval Weave Saree",
+   "category": "heritage-weave",
+   "design": "Zari Oval",
+   "work": "Self-woven oval body with a broad gold zari border.",
+   "colorName": "Crimson",
+   "colors": [
+    "Red",
+    "Gold"
+   ],
+   "images": [
+    "assets/originals/heritage-weave/019.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-024",
+   "name": "Coffee Brown Heritage Procession Saree",
+   "category": "procession-border",
+   "design": "Heritage Procession",
+   "work": "Self-woven body with a figurative procession scene woven into the border.",
+   "colorName": "Coffee Brown",
+   "colors": [
+    "Brown",
+    "Blue"
+   ],
+   "images": [
+    "assets/originals/procession-border/013.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-025",
+   "name": "Coral Red Heritage Procession Saree",
+   "category": "procession-border",
+   "design": "Heritage Procession",
+   "work": "Self-woven body with a figurative procession scene woven into the border.",
+   "colorName": "Coral Red",
+   "colors": [
+    "Red",
+    "Pink"
+   ],
+   "images": [
+    "assets/originals/procession-border/014.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-026",
+   "name": "Crimson Heritage Procession Saree",
+   "category": "procession-border",
+   "design": "Heritage Procession",
+   "work": "Self-woven body with a figurative procession scene woven into the border.",
+   "colorName": "Crimson",
+   "colors": [
+    "Red",
+    "Purple"
+   ],
+   "images": [
+    "assets/originals/procession-border/017.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-027",
+   "name": "Parrot Green Heritage Procession Saree",
+   "category": "procession-border",
+   "design": "Heritage Procession",
+   "work": "Self-woven body with a figurative procession scene woven into the border.",
+   "colorName": "Parrot Green",
+   "colors": [
+    "Green"
+   ],
+   "images": [
+    "assets/originals/procession-border/103.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-028",
+   "name": "Teal Heritage Procession Saree",
+   "category": "procession-border",
+   "design": "Heritage Procession",
+   "work": "Self-woven body with a figurative procession scene woven into the border.",
+   "colorName": "Teal",
+   "colors": [
+    "Green",
+    "Blue"
+   ],
+   "images": [
+    "assets/originals/procession-border/104.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-029",
+   "name": "Navy Blue Diamond Panel Saree",
+   "category": "diamond-panel",
+   "design": "Diamond Panel",
+   "work": "Subtle self-woven body with a diamond-panel zari border.",
+   "colorName": "Navy Blue",
+   "colors": [
+    "Blue"
+   ],
+   "images": [
+    "assets/originals/diamond-panel/015.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-030",
+   "name": "Peacock Blue Diamond Panel Saree",
+   "category": "diamond-panel",
+   "design": "Diamond Panel",
+   "work": "Subtle self-woven body with a diamond-panel zari border.",
+   "colorName": "Peacock Blue",
+   "colors": [
+    "Blue"
+   ],
+   "images": [
+    "assets/originals/diamond-panel/018.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-031",
+   "name": "Slate Grey Diamond Panel Saree",
+   "category": "diamond-panel",
+   "design": "Diamond Panel",
+   "work": "Subtle self-woven body with a diamond-panel zari border.",
+   "colorName": "Slate Grey",
+   "colors": [
+    "Grey"
+   ],
+   "images": [
+    "assets/originals/diamond-panel/021.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-032",
+   "name": "Maroon Temple Arch Saree",
+   "category": "temple-arch",
+   "design": "Temple Arch",
+   "work": "Checked body with a temple-arch zari border.",
+   "colorName": "Maroon",
+   "colors": [
+    "Maroon",
+    "Green"
+   ],
+   "images": [
+    "assets/originals/temple-arch/030.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-033",
+   "name": "Wine Magenta Temple Arch Saree",
+   "category": "temple-arch",
+   "design": "Temple Arch",
+   "work": "Checked body with a temple-arch zari border.",
+   "colorName": "Wine Magenta",
+   "colors": [
+    "Maroon",
+    "Pink"
+   ],
+   "images": [
+    "assets/originals/temple-arch/100.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-034",
+   "name": "Cherry Pink Temple Arch Saree",
+   "category": "temple-arch",
+   "design": "Temple Arch",
+   "work": "Checked body with a temple-arch zari border.",
+   "colorName": "Cherry Pink",
+   "colors": [
+    "Pink",
+    "Red"
+   ],
+   "images": [
+    "assets/originals/temple-arch/106.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-035",
+   "name": "Antique Gold Checkered Saree",
+   "category": "checkered-weave",
+   "design": "Checkered Weave",
+   "work": "Checkerboard weave body with a fine zari lattice border.",
+   "colorName": "Antique Gold",
+   "colors": [
+    "Gold",
+    "Brown"
+   ],
+   "images": [
+    "assets/originals/checkered-weave/022.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-036",
+   "name": "Lime Green Checkered Saree",
+   "category": "checkered-weave",
+   "design": "Checkered Weave",
+   "work": "Checkerboard weave body with a fine zari lattice border.",
+   "colorName": "Lime Green",
+   "colors": [
+    "Green"
+   ],
+   "images": [
+    "assets/originals/checkered-weave/025.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-037",
+   "name": "Rani Pink Checkered Saree",
+   "category": "checkered-weave",
+   "design": "Checkered Weave",
+   "work": "Checkerboard weave body with a fine zari lattice border.",
+   "colorName": "Rani Pink",
+   "colors": [
+    "Pink"
+   ],
+   "images": [
+    "assets/originals/checkered-weave/101.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-038",
+   "name": "Violet Checkered Saree",
+   "category": "checkered-weave",
+   "design": "Checkered Weave",
+   "work": "Checkerboard weave body with a fine zari lattice border.",
+   "colorName": "Violet",
+   "colors": [
+    "Purple"
+   ],
+   "images": [
+    "assets/originals/checkered-weave/105.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-039",
+   "name": "Mint Teal Checkered Saree",
+   "category": "checkered-weave",
+   "design": "Checkered Weave",
+   "work": "Checkerboard weave body with a fine zari lattice border.",
+   "colorName": "Mint Teal",
+   "colors": [
+    "Green"
+   ],
+   "images": [
+    "assets/originals/checkered-weave/110.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-040",
+   "name": "Maroon Paisley Zari Saree",
+   "category": "paisley-zari",
+   "design": "Paisley Zari",
+   "work": "Self-woven body with a large paisley zari border.",
+   "colorName": "Maroon",
+   "colors": [
+    "Maroon",
+    "Green"
+   ],
+   "images": [
+    "assets/originals/paisley-zari/012.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-041",
+   "name": "Silver Grey Paisley Zari Saree",
+   "category": "paisley-zari",
+   "design": "Paisley Zari",
+   "work": "Self-woven body with a large paisley zari border.",
+   "colorName": "Silver Grey",
+   "colors": [
+    "Grey",
+    "Pink"
+   ],
+   "images": [
+    "assets/originals/paisley-zari/023.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-042",
+   "name": "Rust Gold Paisley Zari Saree",
+   "category": "paisley-zari",
+   "design": "Paisley Zari",
+   "work": "Self-woven body with a large paisley zari border.",
+   "colorName": "Rust Gold",
+   "colors": [
+    "Orange",
+    "Gold",
+    "Green"
+   ],
+   "images": [
+    "assets/originals/paisley-zari/024.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-043",
+   "name": "Pista Green Paisley Zari Saree",
+   "category": "paisley-zari",
+   "design": "Paisley Zari",
+   "work": "Self-woven body with a large paisley zari border.",
+   "colorName": "Pista Green",
+   "colors": [
+    "Green"
+   ],
+   "images": [
+    "assets/originals/paisley-zari/042.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-044",
+   "name": "Aubergine Paisley Zari Saree",
+   "category": "paisley-zari",
+   "design": "Paisley Zari",
+   "work": "Self-woven body with a large paisley zari border.",
+   "colorName": "Aubergine",
+   "colors": [
+    "Purple"
+   ],
+   "images": [
+    "assets/originals/paisley-zari/054.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-045",
+   "name": "Mauve Green Paisley Zari Saree",
+   "category": "paisley-zari",
+   "design": "Paisley Zari",
+   "work": "Self-woven body with a large paisley zari border.",
+   "colorName": "Mauve Green",
+   "colors": [
+    "Brown",
+    "Green"
+   ],
+   "images": [
+    "assets/originals/paisley-zari/057.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-046",
+   "name": "Orchid Pink Paisley Zari Saree",
+   "category": "paisley-zari",
+   "design": "Paisley Zari",
+   "work": "Self-woven body with a large paisley zari border.",
+   "colorName": "Orchid Pink",
+   "colors": [
+    "Purple",
+    "Pink"
+   ],
+   "images": [
+    "assets/originals/paisley-zari/107.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-047",
+   "name": "Deep Teal Paisley Zari Saree",
+   "category": "paisley-zari",
+   "design": "Paisley Zari",
+   "work": "Self-woven body with a large paisley zari border.",
+   "colorName": "Deep Teal",
+   "colors": [
+    "Blue",
+    "Green"
+   ],
+   "images": [
+    "assets/originals/paisley-zari/108.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-048",
+   "name": "Peacock Blue Paisley Zari Saree",
+   "category": "paisley-zari",
+   "design": "Paisley Zari",
+   "work": "Self-woven body with a large paisley zari border.",
+   "colorName": "Peacock Blue",
+   "colors": [
+    "Blue",
+    "Green"
+   ],
+   "images": [
+    "assets/originals/paisley-zari/109.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-049",
+   "name": "Violet Blue Paisley Zari Saree",
+   "category": "paisley-zari",
+   "design": "Paisley Zari",
+   "work": "Self-woven body with a large paisley zari border.",
+   "colorName": "Violet Blue",
+   "colors": [
+    "Purple",
+    "Blue"
+   ],
+   "images": [
+    "assets/originals/paisley-zari/112.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-050",
+   "name": "Hot Pink Leaf Border Saree",
+   "category": "leaf-border",
+   "design": "Leaf Border",
+   "work": "Plain-toned body with an oversized leaf motif zari border.",
+   "colorName": "Hot Pink",
+   "colors": [
+    "Pink",
+    "Maroon"
+   ],
+   "images": [
+    "assets/originals/leaf-border/026.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-051",
+   "name": "Salmon Pink Leaf Border Saree",
+   "category": "leaf-border",
+   "design": "Leaf Border",
+   "work": "Plain-toned body with an oversized leaf motif zari border.",
+   "colorName": "Salmon Pink",
+   "colors": [
+    "Pink",
+    "Brown"
+   ],
+   "images": [
+    "assets/originals/leaf-border/033.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-052",
+   "name": "Midnight Blue Leaf Border Saree",
+   "category": "leaf-border",
+   "design": "Leaf Border",
+   "work": "Plain-toned body with an oversized leaf motif zari border.",
+   "colorName": "Midnight Blue",
+   "colors": [
+    "Blue",
+    "Green"
+   ],
+   "images": [
+    "assets/originals/leaf-border/111.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-053",
+   "name": "Turquoise Floral Medallion Saree",
+   "category": "floral-medallion",
+   "design": "Floral Medallion",
+   "work": "Self-woven body with round floral medallions along the border.",
+   "colorName": "Turquoise",
+   "colors": [
+    "Blue"
+   ],
+   "images": [
+    "assets/originals/floral-medallion/028.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-054",
+   "name": "Emerald Teal Floral Medallion Saree",
+   "category": "floral-medallion",
+   "design": "Floral Medallion",
+   "work": "Self-woven body with round floral medallions along the border.",
+   "colorName": "Emerald Teal",
+   "colors": [
+    "Green"
+   ],
+   "images": [
+    "assets/originals/floral-medallion/059.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-055",
+   "name": "Azure Blue Floral Medallion Saree",
+   "category": "floral-medallion",
+   "design": "Floral Medallion",
+   "work": "Self-woven body with round floral medallions along the border.",
+   "colorName": "Azure Blue",
+   "colors": [
+    "Blue"
+   ],
+   "images": [
+    "assets/originals/floral-medallion/098.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-056",
+   "name": "Navy Blue Rose Border Saree",
+   "category": "rose-border",
+   "design": "Rose Border",
+   "work": "Self-woven body with a blooming flower zari border.",
+   "colorName": "Navy Blue",
+   "colors": [
+    "Blue"
+   ],
+   "images": [
+    "assets/originals/rose-border/020.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-057",
+   "name": "Cobalt Blue Rose Border Saree",
+   "category": "rose-border",
+   "design": "Rose Border",
+   "work": "Self-woven body with a blooming flower zari border.",
+   "colorName": "Cobalt Blue",
+   "colors": [
+    "Blue"
+   ],
+   "images": [
+    "assets/originals/rose-border/029.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-058",
+   "name": "Plum Rose Border Saree",
+   "category": "rose-border",
+   "design": "Rose Border",
+   "work": "Self-woven body with a blooming flower zari border.",
+   "colorName": "Plum",
+   "colors": [
+    "Maroon",
+    "Gold"
+   ],
+   "images": [
+    "assets/originals/rose-border/041.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-059",
+   "name": "Peach Pink Classic Butta Saree",
+   "category": "butta-classics",
+   "design": "Butta Classics",
+   "work": "Butta weave body with a contrasting motif border.",
+   "colorName": "Peach Pink",
+   "colors": [
+    "Pink",
+    "Orange"
+   ],
+   "images": [
+    "assets/originals/butta-classics/010.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-060",
+   "name": "Brick Red Classic Butta Saree",
+   "category": "butta-classics",
+   "design": "Butta Classics",
+   "work": "Butta weave body with a contrasting motif border.",
+   "colorName": "Brick Red",
+   "colors": [
+    "Red"
+   ],
+   "images": [
+    "assets/originals/butta-classics/046.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-061",
+   "name": "Indigo Classic Butta Saree",
+   "category": "butta-classics",
+   "design": "Butta Classics",
+   "work": "Butta weave body with a contrasting motif border.",
+   "colorName": "Indigo",
+   "colors": [
+    "Blue",
+    "Purple"
+   ],
+   "images": [
+    "assets/originals/butta-classics/051.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-062",
+   "name": "Forest Green Classic Butta Saree",
+   "category": "butta-classics",
+   "design": "Butta Classics",
+   "work": "Butta weave body with a contrasting motif border.",
+   "colorName": "Forest Green",
+   "colors": [
+    "Green",
+    "Maroon"
+   ],
+   "images": [
+    "assets/originals/butta-classics/055.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-063",
+   "name": "Mustard Maroon Floral Jaal Saree",
+   "category": "floral-jaal",
+   "design": "Floral Jaal",
+   "work": "All-over floral vine weave with a rich zari border and contrast pleats.",
+   "colorName": "Mustard Maroon",
+   "colors": [
+    "Yellow",
+    "Maroon"
+   ],
+   "images": [
+    "assets/originals/floral-jaal/045.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-064",
+   "name": "Beige Purple Floral Jaal Saree",
+   "category": "floral-jaal",
+   "design": "Floral Jaal",
+   "work": "All-over floral vine weave with a rich zari border and contrast pleats.",
+   "colorName": "Beige Purple",
+   "colors": [
+    "Beige",
+    "Purple"
+   ],
+   "images": [
+    "assets/originals/floral-jaal/047.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-065",
+   "name": "Ivory Bottle Green Floral Jaal Saree",
+   "category": "floral-jaal",
+   "design": "Floral Jaal",
+   "work": "All-over floral vine weave with a rich zari border and contrast pleats.",
+   "colorName": "Ivory Bottle Green",
+   "colors": [
+    "Beige",
+    "Green"
+   ],
+   "images": [
+    "assets/originals/floral-jaal/048.jpeg",
+    "assets/originals/floral-jaal/049.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-066",
+   "name": "Pista Coral Floral Jaal Saree",
+   "category": "floral-jaal",
+   "design": "Floral Jaal",
+   "work": "All-over floral vine weave with a rich zari border and contrast pleats.",
+   "colorName": "Pista Coral",
+   "colors": [
+    "Pink",
+    "Green"
+   ],
+   "images": [
+    "assets/originals/floral-jaal/050.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-067",
+   "name": "Olive Red Floral Jaal Saree",
+   "category": "floral-jaal",
+   "design": "Floral Jaal",
+   "work": "All-over floral vine weave with a rich zari border and contrast pleats.",
+   "colorName": "Olive Red",
+   "colors": [
+    "Green",
+    "Red"
+   ],
+   "images": [
+    "assets/originals/floral-jaal/052.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-068",
+   "name": "Royal Blue Floral Jaal Saree",
+   "category": "floral-jaal",
+   "design": "Floral Jaal",
+   "work": "All-over floral vine weave with a rich zari border and contrast pleats.",
+   "colorName": "Royal Blue",
+   "colors": [
+    "Blue"
+   ],
+   "images": [
+    "assets/originals/floral-jaal/053.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-069",
+   "name": "Pink Olive Contrast Pallu Saree",
+   "category": "contrast-pallu",
+   "design": "Contrast Pallu",
+   "work": "Contrast border and pallu with a matching blouse piece shown in the photo.",
+   "colorName": "Pink Olive",
+   "colors": [
+    "Pink",
+    "Green"
+   ],
+   "images": [
+    "assets/originals/contrast-pallu/060.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-070",
+   "name": "Teal Lilac Contrast Pallu Saree",
+   "category": "contrast-pallu",
+   "design": "Contrast Pallu",
+   "work": "Contrast border and pallu with a matching blouse piece shown in the photo.",
+   "colorName": "Teal Lilac",
+   "colors": [
+    "Green",
+    "Purple"
+   ],
+   "images": [
+    "assets/originals/contrast-pallu/061.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-071",
+   "name": "Orange Green Contrast Pallu Saree",
+   "category": "contrast-pallu",
+   "design": "Contrast Pallu",
+   "work": "Contrast border and pallu with a matching blouse piece shown in the photo.",
+   "colorName": "Orange Green",
+   "colors": [
+    "Orange",
+    "Green"
+   ],
+   "images": [
+    "assets/originals/contrast-pallu/062.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-072",
+   "name": "Blush Pink Rose Self Weave Saree",
+   "category": "rose-self",
+   "design": "Rose Self Weave",
+   "work": "Tone-on-tone floral body with a contrast zari border.",
+   "colorName": "Blush Pink",
+   "colors": [
+    "Pink",
+    "Green"
+   ],
+   "images": [
+    "assets/originals/rose-self/064.jpeg",
+    "assets/originals/rose-self/063.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-073",
+   "name": "Ivory Rani Parrot Border Saree",
+   "category": "parrot-border",
+   "design": "Parrot Border",
+   "work": "Mini butta body with a parrot motif zari border and contrast pleats.",
+   "colorName": "Ivory Rani",
+   "colors": [
+    "Beige",
+    "Pink"
+   ],
+   "images": [
+    "assets/originals/parrot-border/065.jpeg"
+   ],
+   "sharedImages": [
+    "assets/originals/parrot-border/066.jpeg",
+    "assets/originals/parrot-border/077.jpeg"
+   ]
+  },
+  {
+   "code": "NZ-074",
+   "name": "Powder Blue Purple Parrot Border Saree",
+   "category": "parrot-border",
+   "design": "Parrot Border",
+   "work": "Mini butta body with a parrot motif zari border and contrast pleats.",
+   "colorName": "Powder Blue Purple",
+   "colors": [
+    "Blue",
+    "Purple"
+   ],
+   "images": [
+    "assets/originals/parrot-border/067.jpeg"
+   ],
+   "sharedImages": [
+    "assets/originals/parrot-border/066.jpeg",
+    "assets/originals/parrot-border/077.jpeg"
+   ]
+  },
+  {
+   "code": "NZ-075",
+   "name": "Pink Teal Parrot Border Saree",
+   "category": "parrot-border",
+   "design": "Parrot Border",
+   "work": "Mini butta body with a parrot motif zari border and contrast pleats.",
+   "colorName": "Pink Teal",
+   "colors": [
+    "Pink",
+    "Green"
+   ],
+   "images": [
+    "assets/originals/parrot-border/068.jpeg"
+   ],
+   "sharedImages": [
+    "assets/originals/parrot-border/066.jpeg",
+    "assets/originals/parrot-border/077.jpeg"
+   ]
+  },
+  {
+   "code": "NZ-076",
+   "name": "Navy Lilac Parrot Border Saree",
+   "category": "parrot-border",
+   "design": "Parrot Border",
+   "work": "Mini butta body with a parrot motif zari border and contrast pleats.",
+   "colorName": "Navy Lilac",
+   "colors": [
+    "Blue",
+    "Pink"
+   ],
+   "images": [
+    "assets/originals/parrot-border/069.jpeg"
+   ],
+   "sharedImages": [
+    "assets/originals/parrot-border/066.jpeg",
+    "assets/originals/parrot-border/077.jpeg"
+   ]
+  },
+  {
+   "code": "NZ-077",
+   "name": "Copper Brown Parrot Border Saree",
+   "category": "parrot-border",
+   "design": "Parrot Border",
+   "work": "Mini butta body with a parrot motif zari border and contrast pleats.",
+   "colorName": "Copper Brown",
+   "colors": [
+    "Orange",
+    "Brown"
+   ],
+   "images": [
+    "assets/originals/parrot-border/070.jpeg"
+   ],
+   "sharedImages": [
+    "assets/originals/parrot-border/066.jpeg",
+    "assets/originals/parrot-border/077.jpeg"
+   ]
+  },
+  {
+   "code": "NZ-078",
+   "name": "Ivory Red Parrot Border Saree",
+   "category": "parrot-border",
+   "design": "Parrot Border",
+   "work": "Mini butta body with a parrot motif zari border and contrast pleats.",
+   "colorName": "Ivory Red",
+   "colors": [
+    "Beige",
+    "Red"
+   ],
+   "images": [
+    "assets/originals/parrot-border/071.jpeg"
+   ],
+   "sharedImages": [
+    "assets/originals/parrot-border/066.jpeg",
+    "assets/originals/parrot-border/077.jpeg"
+   ]
+  },
+  {
+   "code": "NZ-079",
+   "name": "Silver Blue Parrot Border Saree",
+   "category": "parrot-border",
+   "design": "Parrot Border",
+   "work": "Mini butta body with a parrot motif zari border and contrast pleats.",
+   "colorName": "Silver Blue",
+   "colors": [
+    "Grey",
+    "Blue"
+   ],
+   "images": [
+    "assets/originals/parrot-border/072.jpeg"
+   ],
+   "sharedImages": [
+    "assets/originals/parrot-border/066.jpeg",
+    "assets/originals/parrot-border/077.jpeg"
+   ]
+  },
+  {
+   "code": "NZ-080",
+   "name": "Olive Maroon Parrot Border Saree",
+   "category": "parrot-border",
+   "design": "Parrot Border",
+   "work": "Mini butta body with a parrot motif zari border and contrast pleats.",
+   "colorName": "Olive Maroon",
+   "colors": [
+    "Green",
+    "Maroon"
+   ],
+   "images": [
+    "assets/originals/parrot-border/073.jpeg"
+   ],
+   "sharedImages": [
+    "assets/originals/parrot-border/066.jpeg",
+    "assets/originals/parrot-border/077.jpeg"
+   ]
+  },
+  {
+   "code": "NZ-081",
+   "name": "Maroon Lavender Parrot Border Saree",
+   "category": "parrot-border",
+   "design": "Parrot Border",
+   "work": "Mini butta body with a parrot motif zari border and contrast pleats.",
+   "colorName": "Maroon Lavender",
+   "colors": [
+    "Maroon",
+    "Grey"
+   ],
+   "images": [
+    "assets/originals/parrot-border/074.jpeg"
+   ],
+   "sharedImages": [
+    "assets/originals/parrot-border/066.jpeg",
+    "assets/originals/parrot-border/077.jpeg"
+   ]
+  },
+  {
+   "code": "NZ-082",
+   "name": "Mustard Green Parrot Border Saree",
+   "category": "parrot-border",
+   "design": "Parrot Border",
+   "work": "Mini butta body with a parrot motif zari border and contrast pleats.",
+   "colorName": "Mustard Green",
+   "colors": [
+    "Yellow",
+    "Green"
+   ],
+   "images": [
+    "assets/originals/parrot-border/075.jpeg"
+   ],
+   "sharedImages": [
+    "assets/originals/parrot-border/066.jpeg",
+    "assets/originals/parrot-border/077.jpeg"
+   ]
+  },
+  {
+   "code": "NZ-083",
+   "name": "Orange Bottle Green Parrot Border Saree",
+   "category": "parrot-border",
+   "design": "Parrot Border",
+   "work": "Mini butta body with a parrot motif zari border and contrast pleats.",
+   "colorName": "Orange Bottle Green",
+   "colors": [
+    "Orange",
+    "Green"
+   ],
+   "images": [
+    "assets/originals/parrot-border/076.jpeg"
+   ],
+   "sharedImages": [
+    "assets/originals/parrot-border/066.jpeg",
+    "assets/originals/parrot-border/077.jpeg"
+   ]
+  },
+  {
+   "code": "NZ-084",
+   "name": "Aqua Purple Parrot Border Saree",
+   "category": "parrot-border",
+   "design": "Parrot Border",
+   "work": "Mini butta body with a parrot motif zari border and contrast pleats.",
+   "colorName": "Aqua Purple",
+   "colors": [
+    "Blue",
+    "Purple"
+   ],
+   "images": [
+    "assets/originals/parrot-border/078.jpeg"
+   ],
+   "sharedImages": [
+    "assets/originals/parrot-border/066.jpeg",
+    "assets/originals/parrot-border/077.jpeg"
+   ]
+  },
+  {
+   "code": "NZ-085",
+   "name": "Lime Plum Parrot Border Saree",
+   "category": "parrot-border",
+   "design": "Parrot Border",
+   "work": "Mini butta body with a parrot motif zari border and contrast pleats.",
+   "colorName": "Lime Plum",
+   "colors": [
+    "Green",
+    "Purple"
+   ],
+   "images": [
+    "assets/originals/parrot-border/079.jpeg"
+   ],
+   "sharedImages": [
+    "assets/originals/parrot-border/066.jpeg",
+    "assets/originals/parrot-border/077.jpeg"
+   ]
+  },
+  {
+   "code": "NZ-086",
+   "name": "Rani Teal Floral Sprig Saree",
+   "category": "floral-sprig",
+   "design": "Floral Sprig",
+   "work": "Striped weave with a large floral sprig motif in zari.",
+   "colorName": "Rani Teal",
+   "colors": [
+    "Pink",
+    "Green"
+   ],
+   "images": [
+    "assets/originals/floral-sprig/031.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-087",
+   "name": "Peach Sage Floral Sprig Saree",
+   "category": "floral-sprig",
+   "design": "Floral Sprig",
+   "work": "Striped weave with a large floral sprig motif in zari.",
+   "colorName": "Peach Sage",
+   "colors": [
+    "Pink",
+    "Green"
+   ],
+   "images": [
+    "assets/originals/floral-sprig/034.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-088",
+   "name": "Navy Peacock Floral Sprig Saree",
+   "category": "floral-sprig",
+   "design": "Floral Sprig",
+   "work": "Striped weave with a large floral sprig motif in zari.",
+   "colorName": "Navy Peacock",
+   "colors": [
+    "Blue"
+   ],
+   "images": [
+    "assets/originals/floral-sprig/035.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-089",
+   "name": "Sage Violet Floral Sprig Saree",
+   "category": "floral-sprig",
+   "design": "Floral Sprig",
+   "work": "Striped weave with a large floral sprig motif in zari.",
+   "colorName": "Sage Violet",
+   "colors": [
+    "Green",
+    "Purple"
+   ],
+   "images": [
+    "assets/originals/floral-sprig/036.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-090",
+   "name": "Pink Blue Floral Sprig Saree",
+   "category": "floral-sprig",
+   "design": "Floral Sprig",
+   "work": "Striped weave with a large floral sprig motif in zari.",
+   "colorName": "Pink Blue",
+   "colors": [
+    "Pink",
+    "Blue"
+   ],
+   "images": [
+    "assets/originals/floral-sprig/037.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-091",
+   "name": "Mustard Teal Floral Sprig Saree",
+   "category": "floral-sprig",
+   "design": "Floral Sprig",
+   "work": "Striped weave with a large floral sprig motif in zari.",
+   "colorName": "Mustard Teal",
+   "colors": [
+    "Yellow",
+    "Green"
+   ],
+   "images": [
+    "assets/originals/floral-sprig/038.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-092",
+   "name": "Cream Teal Floral Sprig Saree",
+   "category": "floral-sprig",
+   "design": "Floral Sprig",
+   "work": "Striped weave with a large floral sprig motif in zari.",
+   "colorName": "Cream Teal",
+   "colors": [
+    "Beige",
+    "Green"
+   ],
+   "images": [
+    "assets/originals/floral-sprig/040.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-093",
+   "name": "Pearl Teal Floral Sprig Saree",
+   "category": "floral-sprig",
+   "design": "Floral Sprig",
+   "work": "Striped weave with a large floral sprig motif in zari.",
+   "colorName": "Pearl Teal",
+   "colors": [
+    "Grey",
+    "Green"
+   ],
+   "images": [
+    "assets/originals/floral-sprig/043.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-094",
+   "name": "Rose Navy Peacock Pallu Saree",
+   "category": "peacock-pallu",
+   "design": "Peacock Pallu",
+   "work": "Large peacock motif with an ornate zari panel.",
+   "colorName": "Rose Navy",
+   "colors": [
+    "Pink",
+    "Blue"
+   ],
+   "images": [
+    "assets/originals/peacock-pallu/080.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-095",
+   "name": "Grey Teal Peacock Pallu Saree",
+   "category": "peacock-pallu",
+   "design": "Peacock Pallu",
+   "work": "Large peacock motif with an ornate zari panel.",
+   "colorName": "Grey Teal",
+   "colors": [
+    "Grey",
+    "Green"
+   ],
+   "images": [
+    "assets/originals/peacock-pallu/081.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-096",
+   "name": "Red Coffee Peacock Pallu Saree",
+   "category": "peacock-pallu",
+   "design": "Peacock Pallu",
+   "work": "Large peacock motif with an ornate zari panel.",
+   "colorName": "Red Coffee",
+   "colors": [
+    "Red",
+    "Brown"
+   ],
+   "images": [
+    "assets/originals/peacock-pallu/082.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-097",
+   "name": "Stone Blue Peacock Pallu Saree",
+   "category": "peacock-pallu",
+   "design": "Peacock Pallu",
+   "work": "Large peacock motif with an ornate zari panel.",
+   "colorName": "Stone Blue",
+   "colors": [
+    "Grey",
+    "Blue"
+   ],
+   "images": [
+    "assets/originals/peacock-pallu/083.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-098",
+   "name": "Sage Red Peacock Pallu Saree",
+   "category": "peacock-pallu",
+   "design": "Peacock Pallu",
+   "work": "Large peacock motif with an ornate zari panel.",
+   "colorName": "Sage Red",
+   "colors": [
+    "Green",
+    "Red"
+   ],
+   "images": [
+    "assets/originals/peacock-pallu/084.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-099",
+   "name": "Coral Peacock Blue Peacock Pallu Saree",
+   "category": "peacock-pallu",
+   "design": "Peacock Pallu",
+   "work": "Large peacock motif with an ornate zari panel.",
+   "colorName": "Coral Peacock Blue",
+   "colors": [
+    "Orange",
+    "Blue"
+   ],
+   "images": [
+    "assets/originals/peacock-pallu/085.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-100",
+   "name": "Sage Bronze Peacock Pallu Saree",
+   "category": "peacock-pallu",
+   "design": "Peacock Pallu",
+   "work": "Large peacock motif with an ornate zari panel.",
+   "colorName": "Sage Bronze",
+   "colors": [
+    "Green",
+    "Brown"
+   ],
+   "images": [
+    "assets/originals/peacock-pallu/086.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-101",
+   "name": "Taupe Navy Peacock Pallu Saree",
+   "category": "peacock-pallu",
+   "design": "Peacock Pallu",
+   "work": "Large peacock motif with an ornate zari panel.",
+   "colorName": "Taupe Navy",
+   "colors": [
+    "Grey",
+    "Blue"
+   ],
+   "images": [
+    "assets/originals/peacock-pallu/087.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-102",
+   "name": "Sea Teal Peacock Pallu Saree",
+   "category": "peacock-pallu",
+   "design": "Peacock Pallu",
+   "work": "Large peacock motif with an ornate zari panel.",
+   "colorName": "Sea Teal",
+   "colors": [
+    "Green"
+   ],
+   "images": [
+    "assets/originals/peacock-pallu/088.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-103",
+   "name": "Lime Navy Peacock Pallu Saree",
+   "category": "peacock-pallu",
+   "design": "Peacock Pallu",
+   "work": "Large peacock motif with an ornate zari panel.",
+   "colorName": "Lime Navy",
+   "colors": [
+    "Green",
+    "Blue"
+   ],
+   "images": [
+    "assets/originals/peacock-pallu/089.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-104",
+   "name": "Olive Wine Peacock Pallu Saree",
+   "category": "peacock-pallu",
+   "design": "Peacock Pallu",
+   "work": "Large peacock motif with an ornate zari panel.",
+   "colorName": "Olive Wine",
+   "colors": [
+    "Green",
+    "Maroon"
+   ],
+   "images": [
+    "assets/originals/peacock-pallu/090.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-105",
+   "name": "Blush Red Peacock Pallu Saree",
+   "category": "peacock-pallu",
+   "design": "Peacock Pallu",
+   "work": "Large peacock motif with an ornate zari panel.",
+   "colorName": "Blush Red",
+   "colors": [
+    "Pink",
+    "Red"
+   ],
+   "images": [
+    "assets/originals/peacock-pallu/091.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-106",
+   "name": "Copper Black Peacock Pallu Saree",
+   "category": "peacock-pallu",
+   "design": "Peacock Pallu",
+   "work": "Large peacock motif with an ornate zari panel.",
+   "colorName": "Copper Black",
+   "colors": [
+    "Brown",
+    "Black"
+   ],
+   "images": [
+    "assets/originals/peacock-pallu/092.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-107",
+   "name": "Peach Red Peacock Pallu Saree",
+   "category": "peacock-pallu",
+   "design": "Peacock Pallu",
+   "work": "Large peacock motif with an ornate zari panel.",
+   "colorName": "Peach Red",
+   "colors": [
+    "Pink",
+    "Red"
+   ],
+   "images": [
+    "assets/originals/peacock-pallu/093.jpeg"
+   ],
+   "sharedImages": []
+  },
+  {
+   "code": "NZ-108",
+   "name": "Mustard Wine Peacock Pallu Saree",
+   "category": "peacock-pallu",
+   "design": "Peacock Pallu",
+   "work": "Large peacock motif with an ornate zari panel.",
+   "colorName": "Mustard Wine",
+   "colors": [
+    "Yellow",
+    "Maroon"
+   ],
+   "images": [
+    "assets/originals/peacock-pallu/094.jpeg"
+   ],
+   "sharedImages": []
+  }
+ ]
+}

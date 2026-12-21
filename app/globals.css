@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --color-plum: #35132a;
+  --color-plum-deep: #25101f;
+  --color-maroon: #6e1f3c;
+  --color-gold: #8f6a30;
+  --color-gold-soft: #e8cfa0;
+  --color-cream: #f4efe6;
+  --color-ivory: #fbf8f2;
+  --color-sand: #ece4d6;
+  --color-blush: #f1e1dc;
+  --color-ink: #2a1f1d;
+  --color-muted: #6f625b;
+  --color-line: #e0d6c6;
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-jost), system-ui, sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { background: var(--color-ivory); color: var(--color-ink); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+  h1, h2, h3 { font-family: var(--font-serif); font-weight: 500; line-height: 1.1; }
+  button, a, select { cursor: pointer; }
+  button:disabled { cursor: not-allowed; opacity: .55; }
+  :focus-visible { outline: 2px solid var(--color-gold); outline-offset: 2px; }
+}
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-[1320px] px-4 sm:px-8; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-sm px-6 py-3 text-sm tracking-wide transition duration-300; }
+  .btn-primary { @apply bg-plum text-ivory hover:bg-maroon; }
+  .btn-gold { @apply bg-gold-soft text-plum-deep hover:bg-white; }
+  .btn-outline { @apply border border-plum/40 text-plum hover:border-plum hover:bg-plum hover:text-ivory; }
+  .input { @apply w-full rounded-sm border border-line bg-white px-3 py-2.5 text-base text-ink placeholder:text-muted/70 focus:border-gold focus:outline-none sm:text-sm; }
+  .label { @apply mb-1.5 block text-xs uppercase tracking-wider text-muted; }
+  .eyebrow { @apply text-xs uppercase tracking-[0.25em] text-gold; }
+  .card { @apply rounded-md border border-line bg-white p-5; }
+}
+
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+.rise { animation: rise .7s ease both; }
+@supports (animation-timeline: view()) {
+  .reveal { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 35%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

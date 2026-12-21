@@ -1,0 +1,25 @@
+{
+  "name": "saree-store",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node scripts/setup-env.js",
+    "seed": "node --env-file=.env.local scripts/seed.js",
+    "dev": "next dev -p 3100",
+    "build": "next build",
+    "start": "next start -p 3100",
+    "test:e2e": "node --env-file=.env.local scripts/e2e.js"
+  },
+  "dependencies": {
+    "mongoose": "^9.13.2",
+    "next": "^16.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
