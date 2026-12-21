@@ -34,7 +34,7 @@ Check product names and colour tags: they were written by looking at the photogr
 * Originals are in `assets/originals/<design>/`; `data/catalog.json` maps them to 108 products in 19 design categories.
 * Two views of the same saree are grouped (Ivory Bottle Green Floral Jaal, Blush Pink Rose Self Weave).
 * Two "all colours" photos are added to every Parrot Border product.
-* Processed 400/800/1200px WebP files are written to `storage/media` (not upscaled).
+* Processed 400/800/1200px WebP files are stored in MongoDB (not upscaled).
 
 ## Structure
 
@@ -63,18 +63,16 @@ Orders are not emailed or messaged to you; check Admin > Orders.
 With the server running: `npm run test:e2e`. It creates temporary records and removes them afterwards,
 and briefly changes store settings, so run it against a development database, not the live shop.
 
-## Deploy (VPS or any host with a persistent disk)
+## Deploy to Vercel
 
-1. Install Node.js; use MongoDB Atlas or a secured MongoDB server.
-2. Copy the project (including `assets/` and `data/`). Create `.env.local` from `.env.example`:
-   `MONGODB_URI`, a new `SESSION_SECRET`, a strong `ADMIN_PASSWORD`, `NEXT_PUBLIC_SITE_URL=https://your-domain`.
-3. Set `MEDIA_DIR` to a folder that survives redeployments.
-4. `npm ci && npm run seed && npm run build && npm start` (keep it running with pm2 or a service).
-5. Put Nginx or Caddy in front for HTTPS, forward the `Host` header, set `X-Forwarded-For` to the real client IP
-   (rate limiting relies on it), and allow request bodies up to about 50 MB for photo uploads.
-6. Back up the database and `MEDIA_DIR`.
+Products and photos are both stored in MongoDB, so no separate file storage is needed.
 
-Serverless hosts such as Vercel have no persistent disk: uploads would be lost. To use one, first change
-`lib/images.js` and `app/media` to cloud storage (S3, Cloudinary, Vercel Blob).
+1. Push this repository to GitHub and import it in Vercel (framework: Next.js).
+2. Under Settings → Environment Variables add:
+   * `MONGODB_URI`: your Atlas connection string (the database `saree-store` is used if none is named).
+   * `SESSION_SECRET`: the value from your `.env.local`.
+   * `NEXT_PUBLIC_SITE_URL`: the site's public address, e.g. `https://your-site.vercel.app`.
+3. In Atlas → Network Access, make sure Vercel can connect (`0.0.0.0/0`, protected by a strong password).
+4. Deploy. After changing environment variables, redeploy.
 
-Rate limiting is held in memory, so it applies per server process.
+The catalogue and admin account are already in the database; do not run the seed on Vercel.

@@ -3,11 +3,8 @@
 import assert from 'node:assert/strict';
 import mongoose from 'mongoose';
 import sharp from 'sharp';
-import fs from 'node:fs/promises';
-import path from 'node:path';
-import { mediaDir } from '../lib/images.js';
 import { connectDB } from '../lib/db.js';
-import { Order, OrderItem, Cart, Wishlist, Enquiry, Product, Category, Setting } from '../lib/models.js';
+import { Order, OrderItem, Cart, Wishlist, Enquiry, Product, Category, Setting, Media } from '../lib/models.js';
 
 const BASE = process.env.E2E_URL || 'http://localhost:3100';
 const client = () => {
@@ -175,7 +172,7 @@ await Enquiry.deleteMany({ createdAt: { $gte: started }, $or: [{ name: 'E2E Test
 await Product.deleteMany({ code: 'E2E-1' });
 await Category.deleteMany({ slug: 'e2e-category' });
 if (settingsBefore) await Setting.replaceOne({ key: 'store' }, settingsBefore);
-for (const { key } of uploaded) for (const s of [400, 800, 1200]) await fs.rm(path.join(mediaDir(), `${key}-${s}.webp`), { force: true });
+await Media.deleteMany({ name: { $in: uploaded.flatMap(({ key }) => [400, 800, 1200].map((s) => `${key}-${s}.webp`)) } });
 await mongoose.disconnect();
 console.log(`\n${passed} passed, ${failed} failed`);
 process.exit(failed ? 1 : 0);

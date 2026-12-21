@@ -3,20 +3,40 @@ import { useState } from 'react';
 import { api } from '../api-client';
 import { mediaUrl } from '@/lib/constants';
 
+// Hosts such as Vercel reject request bodies over 4.5 MB, so large photos are scaled down first.
+async function shrink(file) {
+  if (file.size <= 4 * 1024 * 1024) return file;
+  const bitmap = await createImageBitmap(file);
+  const scale = Math.min(1, 2400 / Math.max(bitmap.width, bitmap.height));
+  const canvas = document.createElement('canvas');
+  canvas.width = Math.round(bitmap.width * scale);
+  canvas.height = Math.round(bitmap.height * scale);
+  canvas.getContext('2d').drawImage(bitmap, 0, 0, canvas.width, canvas.height);
+  const blob = await new Promise((resolve) => canvas.toBlob(resolve, 'image/jpeg', 0.9));
+  return new File([blob], file.name.replace(/\.\w+$/, '.jpg'), { type: 'image/jpeg' });
+}
+
 // Manages an ordered list of images. The first one is the cover.
 export default function Uploader({ images, onChange, multiple = true, label = 'Images' }) {
   const [state, setState] = useState({ busy: false, error: '' });
   const upload = async (e) => {
     const input = e.currentTarget;
-    const form = new FormData();
-    [...input.files].forEach((f) => form.append('files', f));
+    const files = [...input.files];
+    const added = [];
     setState({ busy: true, error: '' });
     try {
-      const { images: added } = await api('/api/admin/upload', { method: 'POST', form });
+      // One photo per request keeps each upload under the host's size limit.
+      for (const file of files) {
+        const form = new FormData();
+        form.append('files', await shrink(file));
+        added.push(...(await api('/api/admin/upload', { method: 'POST', form })).images);
+      }
       const all = multiple ? [...images, ...added] : added.slice(0, 1);
       onChange([...new Map(all.map((i) => [i.key, i])).values()]);
       setState({ busy: false, error: '' });
-    } catch (err) { setState({ busy: false, error: err.message }); }
+    } catch (err) {
+      if (added.length) onChange([...new Map([...images, ...added].map((i) => [i.key, i])).values()]);
+      setState({ busy: false, error: err.message }); }
     input.value = '';
   };
   const makeFirst = (key) => onChange([...images].sort((a, b) => (b.key === key) - (a.key === key)));
